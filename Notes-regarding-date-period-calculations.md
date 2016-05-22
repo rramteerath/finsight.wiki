@@ -10,4 +10,4 @@ Current accepted date periods... all, ytd, qtd, mtd.
 
 TODO:  
 1. Provide an option to include dividends as part of part of the gain/loss calculation or as a fully separate transaction.  
-2. Ability to take tax considerations into account for reinvested dividends, distributions. More longer term todo. 
+2. Ability to take tax imlications into account for reinvested dividends, distributions. More longer term todo. 
