@@ -9,5 +9,5 @@ Current accepted date periods... all, ytd, qtd, mtd.
     e. Any sell orders would have been removed from the relevant lot and should not exist to affect the calculation quantity.
 
 TODO:  
-1. Provide an option to include dividends as part of part of the gain/loss calculation or as a fully separate transaction.  
-2. Ability to take tax imlications into account for reinvested dividends, distributions. More longer term todo. 
+1. Provide an option to include dividends as part of the gain/loss calculation or as a fully separate transaction.  
+2. Ability to take tax implications into account for reinvested dividends, distributions. More longer term todo. 
